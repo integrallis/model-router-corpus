@@ -163,6 +163,18 @@
       "kept": 250,
       "wrapped": false,
       "note": "categories open_qa, general_qa and brainstorming with no context; OpenAssistant roots were dropped because they span every task"
+    },
+    {
+      "id": "synthetic-instruction-v1",
+      "kind": "synthetic",
+      "license": "Apache-2.0",
+      "generator": "synthesize_instructions.py (authored, not model-generated)",
+      "tasks": [
+        "summarization",
+        "extraction"
+      ],
+      "prompts": 60,
+      "why": "Farmed summarization and extraction prompts all carry their document inline, so a bare instruction with no attached text embedded nowhere near them and misrouted. These cover the instruction-only phrasing that shape left uncovered."
     }
   ]
 }

@@ -2354,3 +2354,63 @@ train	translation	Helsinki-NLP/opus-100	Translate this into Spanish: I only assu
 train	translation	Helsinki-NLP/opus-100	Translate this into Romanian: If he's anywhere, he's messing up the sheets with her.
 train	translation	Helsinki-NLP/opus-100	Render the following in Spanish: It was the asbestos in here, that's what did it!
 train	translation	Helsinki-NLP/opus-100	Put this sentence into French: I tell you, sometimes I can't take it.
+train	summarization	synthetic-instruction-v1	Summarise this quarterly report in three bullet points.
+eval	summarization	synthetic-instruction-v1	Give me a TL;DR of the thread above.
+eval	summarization	synthetic-instruction-v1	Condense the meeting notes into a paragraph.
+train	summarization	synthetic-instruction-v1	Write an executive summary of the attached document.
+train	summarization	synthetic-instruction-v1	What are the key takeaways from this article?
+train	summarization	synthetic-instruction-v1	Boil that down to two sentences.
+train	summarization	synthetic-instruction-v1	Summarise the last release's changelog for a non-technical audience.
+train	summarization	synthetic-instruction-v1	Can you shorten this email while keeping the ask?
+eval	summarization	synthetic-instruction-v1	Give me the highlights of the incident report.
+train	summarization	synthetic-instruction-v1	Recap what we discussed in bullet form.
+train	summarization	synthetic-instruction-v1	Produce a one-paragraph abstract of the paper.
+train	summarization	synthetic-instruction-v1	Cut this down to under 100 words.
+train	summarization	synthetic-instruction-v1	Summarise the customer feedback from last quarter.
+eval	summarization	synthetic-instruction-v1	What's the gist of the document I pasted?
+train	summarization	synthetic-instruction-v1	Turn these meeting minutes into action-oriented bullets.
+eval	summarization	synthetic-instruction-v1	Give me a short digest of this week's support tickets.
+train	summarization	synthetic-instruction-v1	Summarise the pull request description for the release notes.
+train	summarization	synthetic-instruction-v1	Write a brief overview of the findings.
+train	summarization	synthetic-instruction-v1	Reduce this spec to its essential points.
+train	summarization	synthetic-instruction-v1	Sum up the argument the author is making.
+train	summarization	synthetic-instruction-v1	Give me a two-line summary suitable for a Slack message.
+train	summarization	synthetic-instruction-v1	Compress the transcript into the decisions that were made.
+eval	summarization	synthetic-instruction-v1	Summarise this in plain English for a stakeholder.
+train	summarization	synthetic-instruction-v1	What happened in the outage, briefly?
+train	summarization	synthetic-instruction-v1	Draft a summary paragraph for the top of the report.
+train	summarization	synthetic-instruction-v1	Pull out the three most important points from the deck.
+train	summarization	synthetic-instruction-v1	Give me an abridged version of the policy document.
+train	summarization	synthetic-instruction-v1	Summarise the differences between the two proposals.
+train	summarization	synthetic-instruction-v1	Write a short synopsis of the chapter.
+train	summarization	synthetic-instruction-v1	Condense the research notes into something I can skim.
+train	summarization	synthetic-instruction-v1	Give me a quick rundown of the log file.
+eval	summarization	synthetic-instruction-v1	Summarise the API changes since the last version.
+train	summarization	synthetic-instruction-v1	What's the short version?
+train	summarization	synthetic-instruction-v1	Provide a concise summary of the legal terms.
+eval	summarization	synthetic-instruction-v1	Turn this long explanation into a single takeaway.
+train	summarization	synthetic-instruction-v1	Summarise the interview into themes.
+train	summarization	synthetic-instruction-v1	Give me the elevator-pitch version of this proposal.
+train	summarization	synthetic-instruction-v1	Shorten the announcement for the newsletter.
+train	summarization	synthetic-instruction-v1	Summarise the discussion so far for someone joining late.
+train	summarization	synthetic-instruction-v1	Write a digest of the conversation for the record.
+train	extraction	synthetic-instruction-v1	Pull out every email address from the text I pasted.
+eval	extraction	synthetic-instruction-v1	Extract the invoice number and total from this receipt.
+train	extraction	synthetic-instruction-v1	List the dates mentioned in the document.
+train	extraction	synthetic-instruction-v1	Get me all the company names from that article.
+eval	extraction	synthetic-instruction-v1	Extract the phone numbers into a comma-separated list.
+train	extraction	synthetic-instruction-v1	What are the action items and who owns each one?
+train	extraction	synthetic-instruction-v1	Find the version numbers referenced in the changelog.
+train	extraction	synthetic-instruction-v1	Extract the table of prices as JSON.
+train	extraction	synthetic-instruction-v1	List every URL in the page source.
+train	extraction	synthetic-instruction-v1	Pull the author and publication date from the citation.
+train	extraction	synthetic-instruction-v1	Extract the error codes from the stack trace.
+train	extraction	synthetic-instruction-v1	Give me the names and titles of everyone quoted.
+train	extraction	synthetic-instruction-v1	Parse the address into street, city and postcode.
+train	extraction	synthetic-instruction-v1	Extract the key-value pairs from that config block.
+eval	extraction	synthetic-instruction-v1	List the dependencies declared in the manifest.
+train	extraction	synthetic-instruction-v1	Find the monetary amounts and what each one is for.
+train	extraction	synthetic-instruction-v1	Extract the ticket IDs referenced in the commit messages.
+train	extraction	synthetic-instruction-v1	Pull out the deadlines and their owners.
+train	extraction	synthetic-instruction-v1	Get the latitude and longitude from the description.
+eval	extraction	synthetic-instruction-v1	Extract every acronym and expand it if the text defines it.
